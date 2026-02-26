@@ -1,16 +1,38 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Anirudh Sharma</h1>
+<h3 align="center"> Future Software Engineer | Python Developer</h3>
 
-<!--
-**aniruddhsharma-dev/aniruddhsharma-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+- 🎓 2nd Year Student
+- 💻 Currently learning Python
+- 🔥 Goal: Crack High Package SDE Job
+- 📈 Improving DSA & Problem Solving daily
+- 🎯 Consistency > Motivation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+- 💻 Python
+- 🔄 Git & GitHub
+- 🧠 Problem Solving
+- 📚 Learning DSA
+
+---
+
+## 📌 Current Focus
+- Building Python Projects
+- Practicing on LeetCode
+- Strengthening fundamentals
+
+---
+
+## 🌐 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/aniruddh-sharma-8831283b2/
+
+
+## 📊 GitHub Stats
+
+![Anirudh's GitHub stats](https://github-readme-stats.vercel.app/api?username=aniruddhsharma.dev&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aniruddhsharma.dev&layout=compact)
